@@ -81,20 +81,27 @@ All are on from the start; switch off the ones you don't want. Each checks every
 ### Plan and watchlist
 Buy levels and zones, accumulation ladders, a swing book with stops and targets, and a watchlist that shows each name's viewpoint scores.
 
-### Alerts: told when it matters
-- **Five questions set it up:** what to watch, how much you want to hear, which economy (euro area, US or both), which markets you follow, and when. Each answer shows an example of what you'd get, and you finish with your alerts in plain sentences.
-- **Four families:** **Positions** (stops, targets, plan levels), **your book** (big days, a drawdown from its high, falling behind your benchmark, one holding growing too large, a Sunday-evening summary of your week), **economy and markets** (inflation prints, central-bank rate moves, a regime word changing, the yield curve inverting, recession signals, credit stress, a VIX spike, fear & greed at an extreme) and **your research** (a price entering your fair-value range, a thesis due for a revisit, a viewpoint verdict flipping, a new trend signal, new names in an idea, a big move in a competitor).
-- **Only on a change**, never because a level just stays where it is. Turning alerts on never floods you: Desk first notes where things stand.
-- **Now, today or in the Briefing:** some alerts push at once, some after your quiet hours, the rest become a line in your morning Briefing. At night, only a stop can wake you.
-- **Less like this** on any alert raises its bar one step (or moves it to the Briefing), with Undo. **Mute** silences it for a week. Bells on the Markets regime words, and a question when you save a fair-value range.
+### Alerts: tell Desk what to watch
+**Apple's P/E falls below 20 → a push on your phone.** Build alerts like that from chips, or just type them ("apple kgv unter 20"), about any company, any holding, your watchlist, your whole book or the markets. Before you save one, Desk shows how often it would have fired in the last five years.
+
+- **Or let Desk suggest them:** five short questions (or one click for the recommended set) switch on alerts for your positions, your book, the economy and your research. You finish with your alerts in plain sentences.
+- **Four families:** **Positions** (stops, targets, plan levels), **your book** (big days, a drawdown from its high, falling behind your benchmark, one holding growing too large, a Sunday-evening summary of your week), **economy and markets** (inflation prints, central-bank rate moves, a regime word changing, recession signals, credit stress, a VIX spike, fear & greed at an extreme) and **your research** (a price entering your fair-value range, a thesis due for a revisit, a verdict flipping, insiders buying, analysts changing their view). Plus **Mine**: the alerts you built yourself.
+- **Only on a change**, never because a level just stays where it is. At night, only a stop can wake you, and a **daily push limit** (Calm 1, Balanced 3) sends the rest to your morning Briefing.
+- **Less like this** on any alert raises its bar or moves it to the Briefing, with Undo. **Mute** silences it for a week. **Alert me** on any number in Desk starts a new alert from it.
 
 ### Data you can trust
 - A nightly **Data check** compares sources, flags figures that disappear, and spots periods where results are out but figures haven't arrived.
 - **Data reports** keep 90 days of checks. Share an anonymised copy for support: it names no holdings, ISINs or amounts.
 - Every number links to where it came from.
 
-### Ask Claude (optional, off by default)
-Let an AI assistant read your Desk at the level you choose (market data only, weights, or everything) through MCP, with setup for Claude Desktop and Claude Code.
+### Ask Desk (optional, off until you choose a model)
+Ask in plain words: "Is this company expensive against its competitors?", "What fired this week?", "Why did my book fall today?" Desk looks things up with its own tools and shows every step.
+
+- **A model on your computer** (Ollama or LM Studio) keeps everything there. **Claude or another cloud model** uses your own key and sees only what you allow.
+- **It asks before it shares.** For a cloud model, your holdings become H1, H2…, weights become ranges, and buy-ins, trades and notes stay hidden unless you say yes. Each request shows exactly what would leave; answer once, for this chat, always, or no. A log lists everything that left, and every "always" can be revoked.
+- **It proposes, you decide.** It can draft an alert, a watchlist entry, a plan level or a note, and change your alert setup, but nothing changes until you press Create. It can't trade, delete or export.
+- **One line on important alerts:** with a model on your computer, important alerts arrive with a sentence of market context ("ASML −6 %: 4 news stories, mostly about export rules").
+- **Claude Desktop and Claude Code** can still read your Desk through MCP, under the same rules and the same prompts.
 
 ---
 
