@@ -129,6 +129,26 @@ You don't need the `.zip`, `.blockmap` or `.yml` files; Desk uses those to updat
 
 Choose **Import from Trade Republic**. Desk shows step by step how to export your transactions in the Trade Republic app (Profile → Account statements → Transaction export). Or set it up by hand with any broker, or restore a Desk backup.
 
+## Setting up alerts
+
+**Your own alert.** On the Alerts page, open **My alerts** and click **+ New alert**:
+1. Pick what to watch: one company, any holding, your watchlist, your book or a market.
+2. Pick a value, a comparison and a number, for example *P/E · falls below · 20*. **+ and** adds up to three conditions.
+3. Pick how you hear about it: **Push now**, **Push today** or **Briefing only**.
+4. Check how often it would have fired in the last five years, then **Create alert**.
+
+Faster ways in:
+- **Type it** in the builder's top line: "apple kgv unter 20, push now" fills the chips.
+- **Right-click any number** in Desk (long-press on a phone), or use **Alert me** on a company's Research tab: the builder opens with that company and value filled in.
+
+**Let Desk suggest them.** Settings › Alerts › set up (or **Set up alerts** on the banner): five short questions on what to watch, how much, which economy, which markets and when. **+ Add my own alert** opens the same builder.
+
+**How many pushes.** The "How much" answer sets a daily limit: **Calm** at most 1 push a day, **Balanced** 3, **Everything** no limit. The rest waits for your morning Briefing. Stops, and your own alerts set to Push now, always come through.
+
+**On each alert:** **Less like this** raises its bar or moves it to the Briefing (with Undo), **Mute a week** silences it, **Explain** opens Ask Desk on it.
+
+**By chat** (once a model is set under Settings › Ask Desk): "Tell me if Apple's P/E drops under 20", "too many RSI alerts" or "set up my alerts". Desk proposes; nothing is created until you press **Create** or **Confirm**.
+
 ## Updates
 
 Automatic. Desk checks when it starts, every 30 minutes and when you come back to it, and downloads a new version straight away. A banner at the top of the app then counts down and restarts Desk into the new version, with **Restart now** or **Later** (Later installs it the next time you quit). Your data is never touched by an update.
